@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الوسم</string>
+    <string name="app_subtitle">طقس برقة • الأنواء • الصلاة • القبلة • الملاحة</string>
+    <string name="notification_channel_adhan_name">أذان وتنبيهات الصلاة</string>
+    <string name="notification_channel_adhan_desc">تنبيهات مواقيت الصلاة والأذان في تطبيق الوسم</string>
+    <string name="notification_channel_reminder_name">تذكير ما قبل الصلاة</string>
+    <string name="notification_channel_reminder_desc">تنبيهات مسبقة قبل دخول وقت الصلاة</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+</resources>
